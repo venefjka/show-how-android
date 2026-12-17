@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+<title>Show How - folded paper stack foreground V2</title>
+<defs>
+<linearGradient id="bottomPaper" gradientUnits="userSpaceOnUse" x1="53.9085" y1="60.9055" x2="48.6951" y2="75.0823"><stop offset="0" stop-color="#c7c9c8"/><stop offset="0.32" stop-color="#d7d9d8"/><stop offset="0.72" stop-color="#f1f2f1"/><stop offset="1" stop-color="#fafbf9"/></linearGradient>
+<linearGradient id="bottomFold" gradientUnits="userSpaceOnUse" x1="56.2866" y1="68.0396" x2="72.7500" y2="61.2713"><stop offset="0" stop-color="#aeb1b0"/><stop offset="0.5" stop-color="#cdd0ce"/><stop offset="1" stop-color="#f0f1ef"/></linearGradient>
+<linearGradient id="middlePaper" gradientUnits="userSpaceOnUse" x1="53.9085" y1="52.3079" x2="48.6951" y2="66.4848"><stop offset="0" stop-color="#c7c9c8"/><stop offset="0.32" stop-color="#d7d9d8"/><stop offset="0.72" stop-color="#f1f2f1"/><stop offset="1" stop-color="#fafbf9"/></linearGradient>
+<linearGradient id="middleFold" gradientUnits="userSpaceOnUse" x1="56.2866" y1="59.4421" x2="72.7500" y2="52.6738"><stop offset="0" stop-color="#aeb1b0"/><stop offset="0.5" stop-color="#cdd0ce"/><stop offset="1" stop-color="#f0f1ef"/></linearGradient>
+<linearGradient id="upperRear" gradientUnits="userSpaceOnUse" x1="46.3171" y1="38.7713" x2="57.9329" y2="32.8262"><stop offset="0" stop-color="#f2f3f1"/><stop offset="0.5" stop-color="#fdfdfc"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+<linearGradient id="upperFront" gradientUnits="userSpaceOnUse" x1="56.9268" y1="44.7165" x2="48.1463" y2="56.6067"><stop offset="0" stop-color="#eceeeb"/><stop offset="0.55" stop-color="#f7f8f6"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+</defs>
+<g id="sheet-bottom">
+<path d="M31.5000 64.2896 L53.9085 51.4848 L76.5000 64.5640 L54.0915 77.2774 Z" fill="url(#bottomPaper)"/>
+<path d="M54.0915 68.6799 L69.0915 60.2652 L76.5000 64.5640 Z" fill="url(#bottomFold)"/>
+</g>
+<g id="sheet-middle">
+<path d="M31.5000 55.6921 L53.9085 42.8872 L76.5000 55.9665 L54.0915 68.6799 Z" fill="url(#middlePaper)"/>
+<path d="M54.0915 60.0823 L69.0915 51.6677 L76.5000 55.9665 Z" fill="url(#middleFold)"/>
+</g>
+<g id="sheet-top">
+<path d="M31.5000 47.0945 L46.2256 38.6799 L53.7256 30.7226 L76.5000 43.8018 L69.0915 51.6677 L54.0915 60.0823 Z" fill="#f8f9f7"/>
+<path d="M46.2256 38.6799 L53.7256 30.7226 L76.5000 43.8018 L69.0915 51.6677 Z" fill="url(#upperRear)"/>
+<path d="M31.5000 47.0945 L46.2256 38.6799 L69.0915 51.6677 L54.0915 60.0823 Z" fill="url(#upperFront)"/>
+<path d="M53.3598 34.9299 L55.8293 36.4848 M54.0000 36.7591 L55.8293 36.4848 L55.6463 34.6555" fill="none" stroke="#c6c9c6" stroke-width="0.39" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="coral">#E75B50</color>
+    <color name="canvas_dark">#151515</color>
+    <!-- S00: white paper in both themes; coral background in light, near-black in dark. -->
+    <color name="splash_bg">#E75B50</color>
+    <color name="splash_mark">#FFFFFF</color>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 8–11: the same set as data_extraction_rules.xml. -->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="file" path="originals/" />
+    <include domain="file" path="rendered/" />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

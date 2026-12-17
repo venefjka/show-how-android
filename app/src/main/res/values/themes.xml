@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme only; everything inside is drawn by Compose (ShowHowTheme). -->
+    <style name="Theme.ShowHow" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+
+    <!-- S00 system splash (androidx core-splashscreen: Android 12+ natively, a static mark before). -->
+    <style name="Theme.ShowHow.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_mark_unfold</item>
+        <item name="windowSplashScreenAnimationDuration">800</item>
+        <item name="postSplashScreenTheme">@style/Theme.ShowHow</item>
+    </style>
+</resources>

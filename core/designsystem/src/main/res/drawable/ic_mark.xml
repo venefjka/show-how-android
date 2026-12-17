@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Show How mark (Foundations › Logo), the wordmark's symbol; tinted by the caller. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="25dp" android:height="20dp" android:viewportWidth="70.1" android:viewportHeight="56.1">
+    <group android:translateX="-37" android:translateY="-66.8">
+        <path android:pathData="M78.1,71.1 L56.7,73.6 L62.2,94.2 L41.25,96.9 L46.93,117.28 L47.44,118.64 L60.94,102.55 L74.84,118.64 L88.94,102.03 L102.84,118.64"
+            android:strokeColor="#FF000000" android:strokeWidth="8.51" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"/>
+    </group>
+</vector>

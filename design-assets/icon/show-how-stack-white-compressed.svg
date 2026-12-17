@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <title>Show How — compressed white paper stack, V5 midpoint</title>
+  <defs>
+    <linearGradient id="bottomPaper" gradientUnits="userSpaceOnUse" x1="54.063188" y1="52.827473" x2="48.078312" y2="64.415693">
+      <stop offset="0" stop-color="#c7c9c8" />
+      <stop offset="0.32" stop-color="#d7d9d8" />
+      <stop offset="0.72" stop-color="#f1f2f1" />
+      <stop offset="1" stop-color="#fafbf9" />
+    </linearGradient>
+    <linearGradient id="bottomFold" gradientUnits="userSpaceOnUse" x1="55.840216" y1="65.568821" x2="73.401252" y2="54.296532">
+      <stop offset="0" stop-color="#aeb1b0" />
+      <stop offset="0.5" stop-color="#cdd0ce" />
+      <stop offset="1" stop-color="#f0f1ef" />
+    </linearGradient>
+    <linearGradient id="middlePaper" gradientUnits="userSpaceOnUse" x1="54.063191" y1="52.827420" x2="48.078313" y2="64.415679">
+      <stop offset="0" stop-color="#c7c9c8" />
+      <stop offset="0.32" stop-color="#d7d9d8" />
+      <stop offset="0.72" stop-color="#f1f2f1" />
+      <stop offset="1" stop-color="#fafbf9" />
+    </linearGradient>
+    <linearGradient id="middleFold" gradientUnits="userSpaceOnUse" x1="55.840212" y1="65.568910" x2="73.401250" y2="54.296575">
+      <stop offset="0" stop-color="#aeb1b0" />
+      <stop offset="0.5" stop-color="#cdd0ce" />
+      <stop offset="1" stop-color="#f0f1ef" />
+    </linearGradient>
+    <linearGradient id="upperRear" gradientUnits="userSpaceOnUse" x1="46.593903" y1="47.933935" x2="58.688609" y2="47.060765">
+      <stop offset="0" stop-color="#f8f9f7" />
+      <stop offset="0.5" stop-color="#f8f9f7" />
+      <stop offset="1" stop-color="#f8f9f7" />
+    </linearGradient>
+    <linearGradient id="upperFront" gradientUnits="userSpaceOnUse" x1="57.099405" y1="53.909525" x2="47.539560" y2="63.287023">
+      <stop offset="0" stop-color="#f8f9f7" />
+      <stop offset="0.55" stop-color="#f8f9f7" />
+      <stop offset="1" stop-color="#f8f9f7" />
+    </linearGradient>
+  </defs>
+  <path id="bottom" d="M30.92340 53.74212 L54.48510 44.84635 L77.07660 57.87073 L53.51490 66.76650 Z" fill="url(#bottomPaper)" />
+  <path id="return-bottom" d="M30.92340 53.74212 L54.48510 44.84635 L77.07660 57.87073 L53.51490 66.76650 Z" fill="url(#bottomFold)" />
+  <path id="middle" d="M30.92340 53.74212 L54.48510 44.84635 L77.07660 57.87073 L53.51490 66.76650 Z" fill="url(#middlePaper)" />
+  <path id="return-middle" d="M30.92340 53.74212 L54.48510 44.84635 L77.07660 57.87073 L53.51490 66.76650 Z" fill="url(#middleFold)" />
+  <path id="top-base" d="M30.92340 53.74212 L46.52937 47.85005 L54.48510 44.84635 L77.07660 57.87073 L69.12087 60.87443 L53.51490 66.76650 Z" fill="#f8f9f7" />
+  <path id="top-rear" d="M46.52937 47.85005 L54.48510 44.84635 L77.07660 57.87073 L69.12087 60.87443 Z" fill="url(#upperRear)" />
+  <path id="top-front" d="M30.92340 53.74212 L46.52937 47.85005 L69.12087 60.87443 L53.51490 66.76650 Z" fill="url(#upperFront)" />
+  <path id="arrow" d="M53.93817 47.26325 L56.37609 48.75886 M54.50270 48.50156 L56.37609 48.75886 L56.27655 47.62570" fill="none" stroke="#c6c9c6" stroke-width="0.39" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
